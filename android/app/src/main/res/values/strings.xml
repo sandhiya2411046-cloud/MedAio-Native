@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MedAio</string>
+    <string name="medaio_tagline">AI Healthcare · Tamil Nadu</string>
+    <string name="emergency_call">Emergency Call</string>
+    <string name="book_appointment">Book Appointment</string>
+</resources>

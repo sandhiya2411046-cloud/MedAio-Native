@@ -1,0 +1,15 @@
+node_modules/
+.env
+android/build/
+android/.gradle/
+android/app/build/
+android/local.properties
+android/app/google-services.json
+*.keystore
+!debug.keystore
+ios/build/
+ios/Pods/
+.expo/
+dist/
+*.log
+.DS_Store
